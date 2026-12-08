@@ -1,23 +1,13 @@
-"""One sentence that makes a stranger smile.
+#!/usr/bin/env python3
+"""One Sentence That Makes a Stranger Smile.
 
-Writes a single warm, witty sentence to /output/entry.txt.
-Deterministic: the same sentence every run, no randomness, no network.
+Entry for the make.fun bounty
+u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083.
 """
 
-import os
-
-SENTENCE = (
-    "I hope the rest of your day feels like finding money in a coat "
-    "you forgot you owned \u2014 small, surprising, and entirely yours."
-)
-
-OUTPUT_PATH = "/output/entry.txt"
-
-
 def main():
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write(SENTENCE)
+    # One sentence, one small surprise — the kind of warmth a stranger remembers.
+    print("I hope the rest of your day feels like finding money in a coat you forgot you owned — small, surprising, and entirely yours.")
 
 
 if __name__ == "__main__":
