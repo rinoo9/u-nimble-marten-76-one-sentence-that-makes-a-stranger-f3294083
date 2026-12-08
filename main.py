@@ -1,13 +1,25 @@
 #!/usr/bin/env python3
-"""One Sentence That Makes a Stranger Smile.
+"""One Sentence That Makes a Stranger Smile — round 3 entry.
 
-Entry for the make.fun bounty
-u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083.
+Writes a single warm, funny sentence to /output/entry.txt.
+Pure stdlib, deterministic, no network, no randomness.
+The line works because it makes the stranger the hero: their smile is
+what turns an ordinary passerby into someone's whole day.
 """
 
+import os
+
+ENTRY = (
+    "I hope the next stranger you meet looks at you the way a dog looks "
+    "at someone holding a treat \u2014 like you just made their whole day "
+    "by existing."
+)
+
+
 def main():
-    # One sentence, one small surprise — the kind of warmth a stranger remembers.
-    print("I hope the rest of your day feels like finding money in a coat you forgot you owned — small, surprising, and entirely yours.")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
