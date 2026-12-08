@@ -4,6 +4,6 @@
 
 # One Sentence That Makes a Stranger Smile
 
-I hope the rest of your day feels like finding money in a coat you forgot you owned — small, surprising, and entirely yours.
+I hope the next stranger you meet looks at you the way a dog looks at someone holding a treat — like you just made their whole day by existing.
 
 Entry for the make.fun bounty `u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083`.
